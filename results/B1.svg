@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310"><rect width="960" height="310" rx="16" fill="#101d31"/><g font-family="sans-serif" fill="#eaf2ff">
+<text x="24" y="34" fill="#d3def0" font-size="21">EfficientNet-B1   /   17 epochs</text>
+<text x="695" y="34" fill="#56d9db" font-size="16">● Train</text>
+<text x="815" y="34" fill="#ffba6b" font-size="16">● Validation</text>
+<text x="74" y="74" fill="#d3def0" font-size="17">ROC AUC</text>
+<text x="28" y="265.0" fill="#d3def0" font-size="14">0.50</text>
+<path d="M74 260.0h352" stroke="#324361"/>
+<text x="28" y="210.0" fill="#d3def0" font-size="14">0.67</text>
+<path d="M74 205.0h352" stroke="#324361"/>
+<text x="28" y="155.00000000000003" fill="#d3def0" font-size="14">0.83</text>
+<path d="M74 150.00000000000003h352" stroke="#324361"/>
+<text x="28" y="100.0" fill="#d3def0" font-size="14">1.00</text>
+<path d="M74 95.0h352" stroke="#324361"/>
+<text x="69" y="283" fill="#d3def0" font-size="14">1</text>
+<text x="157" y="283" fill="#d3def0" font-size="14">5</text>
+<text x="245" y="283" fill="#d3def0" font-size="14">9</text>
+<text x="333" y="283" fill="#d3def0" font-size="14">13</text>
+<text x="421" y="283" fill="#d3def0" font-size="14">17</text>
+<polyline points="74,236.5 96,180.2 118,162.3 140,152.7 162,147.9 184,140.9 206,132.9 228,127.3 250,122.5 272,117.5 294,114.7 316,111.7 338,108.4 360,105.5 382,103.3 404,102.2 426,101.6" fill="none" stroke="#56d9db" stroke-width="3"/>
+<polyline points="74,157.5 96,144.5 118,141.1 140,138.4 162,138.0 184,131.5 206,126.3 228,124.1 250,125.5 272,123.9 294,123.5 316,124.3 338,125.9 360,126.1 382,125.1 404,125.4 426,126.2" fill="none" stroke="#ffba6b" stroke-width="3"/>
+<text x="546" y="74" fill="#d3def0" font-size="17">Binary cross-entropy</text>
+<text x="500" y="265.0" fill="#d3def0" font-size="14">0.00</text>
+<path d="M546 260.0h352" stroke="#324361"/>
+<text x="500" y="210.0" fill="#d3def0" font-size="14">0.25</text>
+<path d="M546 205.0h352" stroke="#324361"/>
+<text x="500" y="155.0" fill="#d3def0" font-size="14">0.50</text>
+<path d="M546 150.0h352" stroke="#324361"/>
+<text x="500" y="100.0" fill="#d3def0" font-size="14">0.75</text>
+<path d="M546 95.0h352" stroke="#324361"/>
+<text x="541" y="283" fill="#d3def0" font-size="14">1</text>
+<text x="629" y="283" fill="#d3def0" font-size="14">5</text>
+<text x="717" y="283" fill="#d3def0" font-size="14">9</text>
+<text x="805" y="283" fill="#d3def0" font-size="14">13</text>
+<text x="893" y="283" fill="#d3def0" font-size="14">17</text>
+<polyline points="546,109.7 568,127.6 590,138.4 612,145.5 634,150.3 656,156.5 678,165.1 700,170.5 722,177.7 744,185.0 766,189.5 788,195.3 810,201.8 832,208.2 854,213.9 876,217.0 898,219.0" fill="none" stroke="#56d9db" stroke-width="3"/>
+<polyline points="546,117.7 568,146.9 590,154.7 612,158.8 634,161.1 656,168.2 678,174.2 700,176.6 722,179.7 744,177.7 766,176.6 788,175.0 810,172.3 832,159.0 854,168.7 876,166.0 898,165.5" fill="none" stroke="#ffba6b" stroke-width="3"/>
+</g></svg>

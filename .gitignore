@@ -1,0 +1,10 @@
+data/
+runs/
+*.keras
+*.h5
+*.jpg
+*.jpeg
+*.png
+.venv/
+__pycache__/
+.env

@@ -1,0 +1,15 @@
+precision    recall  f1-score   support
+
+    Melanoma       0.68      0.84      0.75      1327
+Non Melanoma       0.92      0.83      0.87      3030
+
+    accuracy                           0.83      4357
+   macro avg       0.80      0.83      0.81      4357
+weighted avg       0.85      0.83      0.83      4357
+
+
+Confusion Matrix:
+[[1116  211]
+ [ 527 2503]]
+
+ROC AUC: 0.9137
