@@ -2,9 +2,9 @@
 
 [![Verification](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet/actions/workflows/check.yml/badge.svg)](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet/actions/workflows/check.yml) ![Stack](https://img.shields.io/badge/Python-TensorFlow%20%C2%B7%20Keras-494484) [![View results](https://img.shields.io/badge/View%20results-166564)](#reported-test-results)
 
-For my final-year project, I fine-tuned three EfficientNet models to classify dermoscopic images from ISIC 2019 as melanoma or non-melanoma. I compared how often each model detected melanoma and how often it raised a false alarm.
+For my final-year project, I compared EfficientNet-B0, B1 and B2 for melanoma classification on ISIC 2019 dermoscopic images. I fine-tuned EfficientNet-B1 using data augmentation and class weights.
 
-**EfficientNet-B1 detected 1,116 of 1,327 melanomas** and correctly classified 3,619 of 4,357 images overall. B2 caught 11 additional melanomas at the cost of 50 additional false positives.
+**EfficientNet-B1 achieved 83.06% accuracy and 84.10% melanoma sensitivity** across 4,357 test images. It detected **1,116 of 1,327 melanomas** and correctly classified 3,619 images overall.
 
 ## Reported test results
 
@@ -14,7 +14,7 @@ For my final-year project, I fine-tuned three EfficientNet models to classify de
 | [EfficientNet-B1](results/B1.txt) | 240 × 240 | **83.06%** | 84.10% | 211 | **527** | **0.9137** |
 | [EfficientNet-B2](results/B2.txt) | 260 × 260 | 82.17% | **84.93%** | **200** | 577 | 0.9126 |
 
-Each model name links to its classification report and confusion matrix. Sensitivity measures the share of melanomas detected at a threshold of 0.5.
+B2 detected 11 more melanomas than B1 but produced 50 more false positives. Each model name links to its classification report and confusion matrix. Sensitivity measures the share of melanomas detected at a threshold of 0.5.
 
 **Evaluation note.** The [archived scripts](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet/tree/48372b73babc42347eb512c50974ae37a1888a1e/models) use the same data for checkpoint selection and evaluation. The original split manifest is unavailable, so the independence of these test results cannot be verified.
 
@@ -34,7 +34,7 @@ Each model starts with an ImageNet-pretrained backbone. The [trainer](experiment
 
 ![EfficientNet-B1 training and validation AUC and loss over 17 epochs](results/B1.svg)
 
-Validation AUC peaked at epoch 11. Training AUC continued to rise while validation loss increased, a sign of overfitting.
+EfficientNet-B1 reached a **peak validation ROC AUC of 0.9137** at epoch 11. Training AUC continued to rise while validation loss increased, a sign of overfitting.
 
 [View B0 training log](results/B0.csv) · [View B1 training log](results/B1.csv)
 
@@ -54,7 +54,7 @@ The [audit](audit.py) calculates accuracy, sensitivity, precision and F1 from th
 <details>
 <summary><strong>Install dependencies and check the models</strong></summary>
 
-Use a Python 3.12 virtual environment.
+Use a Python 3.12 virtual environment. The current trainer applies class weights and expects any augmentation to be handled separately on training images only.
 
 ```sh
 python -m pip install -r requirements.txt
