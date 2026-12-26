@@ -3,6 +3,8 @@ import argparse
 import os
 from pathlib import Path
 
+from prepare import verify_counts
+
 os.environ["TF_USE_LEGACY_KERAS"] = "1"
 import numpy as np
 import tensorflow as tf
@@ -45,6 +47,7 @@ def train(root, variant, out):
     tf.keras.utils.set_random_seed(42)
     data = dataset(root / "train", SIZES[variant], True)
     val = dataset(root / "val", SIZES[variant])
+    verify_counts(len(data.file_paths), len(val.file_paths))
     labels = [CLASSES.index(Path(p).relative_to(root / "train").parts[0])
               for p in data.file_paths]
     weights = compute_class_weight("balanced", classes=np.arange(2), y=np.array(labels))
@@ -67,6 +70,8 @@ def train(root, variant, out):
 
 
 def evaluate(model, folder, out):
+    if folder.resolve().name != "test":
+        raise ValueError("Use the separate test directory for final evaluation")
     import matplotlib.pyplot as plt
     ds = dataset(folder, model.input_shape[1])
     labels = np.concatenate([y.numpy().ravel() for _, y in ds]).astype(int)
