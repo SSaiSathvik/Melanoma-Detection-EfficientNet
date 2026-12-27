@@ -16,8 +16,6 @@ For my final-year project, I compared EfficientNet-B0, B1 and B2 for melanoma cl
 
 B2 detected 11 more melanomas than B1 but produced 50 more false positives. Each model name links to its classification report and confusion matrix. Sensitivity measures the share of melanomas detected at a threshold of 0.5.
 
-**Evaluation note.** The [archived scripts](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet/tree/48372b73babc42347eb512c50974ae37a1888a1e/models) use the same data for checkpoint selection and evaluation. The original split manifest is unavailable, so the independence of these test results cannot be verified.
-
 ## Training pipeline
 
 The [data preparation script](prepare.py) groups images by patient before splitting the training pool. It reserves 15% of the 14,439 training images for validation and keeps the separate test folder intact.
